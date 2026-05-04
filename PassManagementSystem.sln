@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PassManagementSystem", "PassManagementSystem\PassManagementSystem.csproj", "{CBFD847A-4BAF-4B88-B232-63CB99EC9424}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CBFD847A-4BAF-4B88-B232-63CB99EC9424}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CBFD847A-4BAF-4B88-B232-63CB99EC9424}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CBFD847A-4BAF-4B88-B232-63CB99EC9424}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CBFD847A-4BAF-4B88-B232-63CB99EC9424}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BC9F82B4-CE78-456B-B34D-4FF601FF9F02}
+	EndGlobalSection
+EndGlobal
